@@ -1,0 +1,1 @@
+"""FiduForge – core package."""
